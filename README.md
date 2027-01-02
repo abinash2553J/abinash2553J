@@ -30,7 +30,7 @@ I build practical web applications and developer tools, and I'm exploring AI, da
 - 🤖 Exploring AI-powered products, machine learning, and automation.
 - 🔐 Interested in backend engineering, developer experience, and software security.
 - 🌱 Learning by shipping projects, improving code quality, and contributing to open source.
-- 🌐 Visit my [portfolio](https://my-portfolio-eight-kappa-24.vercel.app/) to see more of my work.
+- 🌐 Visit my [portfolio](https://portfolio-zeta-eight-qhdccvc3k1.vercel.app/) to see more of my work.
 
 ## 🛠️ Tech Stack
 
